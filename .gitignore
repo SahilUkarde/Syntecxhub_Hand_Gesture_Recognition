@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.DS_Store
+*.egg-info/
+.idea/
+.vscode/
+*.log
+
+# Auto-downloaded MediaPipe model (fetched automatically on first run)
+hand_landmarker.task
